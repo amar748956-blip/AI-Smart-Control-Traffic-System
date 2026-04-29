@@ -1,0 +1,38 @@
+name: traffic_app
+description: "A Smart Traffic Management System - VeloSync AI"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Icons and Fonts
+  cupertino_icons: ^1.0.6
+  google_fonts: ^6.1.0
+
+  # Firebase for Real-time Data
+  firebase_core: ^2.24.2
+  firebase_database: ^10.4.0
+
+  # Mapping and Location (Free - No API Key required for OpenStreetMap)
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.1
+  geolocator: ^13.0.2
+  http: ^1.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # If you have images or assets, add them here
+  # assets:
+  #   - assets/images/
