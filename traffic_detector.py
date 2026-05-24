@@ -91,8 +91,8 @@ def start_camera(name, source):
 # --- 4. RUN ---
 sources = {
     "Webcam": 0,
-    "Hotspot_Phone": "http://172.20.26.84:4747/video",
-    "Client_Phone": "http://172.20.26.2:4747/video"
+    "Hotspot_Phone": "http://192.168.43.1:4747/video",   # Phone sharing hotspot
+    "Client_Phone": "http://192.168.43.117:4747/video"   # Phone connected via WiFi
 }
 
 print("Starting AI Dashboard... Adjusted to 60% Confidence.")

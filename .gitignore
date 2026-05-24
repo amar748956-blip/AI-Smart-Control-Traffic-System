@@ -44,3 +44,12 @@ app.*.map.json
 
 
 serviceAccountKey.json
+
+# Python / ML model weights
+*.pt
+*.pth
+__pycache__/
+*.pyc
+
+# Flutter build output
+traffic_app/build/
